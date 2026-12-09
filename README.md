@@ -1,4 +1,4 @@
-# anastasiya-soik
+# Technical Project & Delivery Management
 
 **Technical Project Manager · Delivery Manager**
 
